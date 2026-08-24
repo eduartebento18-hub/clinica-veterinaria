@@ -27,3 +27,10 @@ Sistema verifica credenciais
             |
             v
         Dashboard
+
+Aula 8:
+Migrations + Model
+Form Request
+7 metodos do Controler de Animas
+(index, create, edit, show)
+Criar as Rotas web.php
