@@ -70,7 +70,7 @@ Route::middleware(['auth', 'user.active'])->group(function () {
 
         Route::get('/species/{specie}/races', [DropdownController::class, 'racesBySpecie'])->name('api.races');
     });
-   
+
 });
 
 
