@@ -13,7 +13,6 @@ return new class extends Migration
     {
         Schema::create('certificates', function (Blueprint $table) {
             $table->id();
-            $table->timestamps();
         
             $table->foreignId('animal_id')
                   ->constrained('animals')
